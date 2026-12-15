@@ -5686,7 +5686,7 @@
    "date": "2026-12-07",
    "horizon": "2026-12-13",
    "p": 0.2,
-   "outcome": null
+   "outcome": false
   },
   {
    "id": "weekend-streak:2026-12-07",
@@ -5694,7 +5694,7 @@
    "date": "2026-12-07",
    "horizon": "2026-12-13",
    "p": 0.143,
-   "outcome": null
+   "outcome": false
   },
   {
    "id": "python-commit:2026-12-08",
@@ -5718,7 +5718,7 @@
    "date": "2026-12-08",
    "horizon": "2026-12-13",
    "p": 0.2,
-   "outcome": null
+   "outcome": false
   },
   {
    "id": "weekend-streak:2026-12-08",
@@ -5726,7 +5726,7 @@
    "date": "2026-12-08",
    "horizon": "2026-12-13",
    "p": 0.143,
-   "outcome": null
+   "outcome": false
   },
   {
    "id": "python-commit:2026-12-09",
@@ -5750,7 +5750,7 @@
    "date": "2026-12-09",
    "horizon": "2026-12-13",
    "p": 0.2,
-   "outcome": null
+   "outcome": false
   },
   {
    "id": "weekend-streak:2026-12-09",
@@ -5758,7 +5758,7 @@
    "date": "2026-12-09",
    "horizon": "2026-12-13",
    "p": 0.143,
-   "outcome": null
+   "outcome": false
   },
   {
    "id": "python-commit:2026-12-10",
@@ -5782,7 +5782,7 @@
    "date": "2026-12-10",
    "horizon": "2026-12-13",
    "p": 0.167,
-   "outcome": null
+   "outcome": false
   },
   {
    "id": "weekend-streak:2026-12-10",
@@ -5790,7 +5790,7 @@
    "date": "2026-12-10",
    "horizon": "2026-12-13",
    "p": 0.143,
-   "outcome": null
+   "outcome": false
   },
   {
    "id": "python-commit:2026-12-11",
@@ -5814,7 +5814,7 @@
    "date": "2026-12-11",
    "horizon": "2026-12-13",
    "p": 0.167,
-   "outcome": null
+   "outcome": false
   },
   {
    "id": "weekend-streak:2026-12-11",
@@ -5822,7 +5822,7 @@
    "date": "2026-12-11",
    "horizon": "2026-12-13",
    "p": 0.143,
-   "outcome": null
+   "outcome": false
   },
   {
    "id": "python-commit:2026-12-12",
@@ -5830,7 +5830,7 @@
    "date": "2026-12-12",
    "horizon": "2026-12-13",
    "p": 0.143,
-   "outcome": null
+   "outcome": false
   },
   {
    "id": "new-repo-month:2026-12-12",
@@ -5846,7 +5846,7 @@
    "date": "2026-12-12",
    "horizon": "2026-12-13",
    "p": 0.167,
-   "outcome": null
+   "outcome": false
   },
   {
    "id": "weekend-streak:2026-12-12",
@@ -5854,7 +5854,7 @@
    "date": "2026-12-12",
    "horizon": "2026-12-13",
    "p": 0.143,
-   "outcome": null
+   "outcome": false
   },
   {
    "id": "python-commit:2026-12-13",
@@ -5862,7 +5862,7 @@
    "date": "2026-12-13",
    "horizon": "2026-12-14",
    "p": 0.143,
-   "outcome": null
+   "outcome": false
   },
   {
    "id": "new-repo-month:2026-12-13",
@@ -5878,13 +5878,45 @@
    "date": "2026-12-13",
    "horizon": "2026-12-13",
    "p": 0.167,
-   "outcome": null
+   "outcome": false
   },
   {
    "id": "weekend-streak:2026-12-13",
    "market": "weekend-streak",
    "date": "2026-12-13",
    "horizon": "2026-12-13",
+   "p": 0.143,
+   "outcome": false
+  },
+  {
+   "id": "python-commit:2026-12-15",
+   "market": "python-commit",
+   "date": "2026-12-15",
+   "horizon": "2026-12-16",
+   "p": 0.143,
+   "outcome": null
+  },
+  {
+   "id": "new-repo-month:2026-12-15",
+   "market": "new-repo-month",
+   "date": "2026-12-15",
+   "horizon": "2026-12-31",
+   "p": 0.714,
+   "outcome": null
+  },
+  {
+   "id": "night-dive-week:2026-12-15",
+   "market": "night-dive-week",
+   "date": "2026-12-15",
+   "horizon": "2026-12-20",
+   "p": 0.167,
+   "outcome": null
+  },
+  {
+   "id": "weekend-streak:2026-12-15",
+   "market": "weekend-streak",
+   "date": "2026-12-15",
+   "horizon": "2026-12-20",
    "p": 0.143,
    "outcome": null
   }
