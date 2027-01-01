@@ -5518,7 +5518,7 @@
    "date": "2026-12-02",
    "horizon": "2026-12-31",
    "p": 0.714,
-   "outcome": null
+   "outcome": true
   },
   {
    "id": "night-dive-week:2026-12-02",
@@ -5550,7 +5550,7 @@
    "date": "2026-12-03",
    "horizon": "2026-12-31",
    "p": 0.714,
-   "outcome": null
+   "outcome": true
   },
   {
    "id": "night-dive-week:2026-12-03",
@@ -5582,7 +5582,7 @@
    "date": "2026-12-04",
    "horizon": "2026-12-31",
    "p": 0.714,
-   "outcome": null
+   "outcome": true
   },
   {
    "id": "night-dive-week:2026-12-04",
@@ -5614,7 +5614,7 @@
    "date": "2026-12-05",
    "horizon": "2026-12-31",
    "p": 0.714,
-   "outcome": null
+   "outcome": true
   },
   {
    "id": "night-dive-week:2026-12-05",
@@ -5646,7 +5646,7 @@
    "date": "2026-12-06",
    "horizon": "2026-12-31",
    "p": 0.714,
-   "outcome": null
+   "outcome": true
   },
   {
    "id": "night-dive-week:2026-12-06",
@@ -5678,7 +5678,7 @@
    "date": "2026-12-07",
    "horizon": "2026-12-31",
    "p": 0.714,
-   "outcome": null
+   "outcome": true
   },
   {
    "id": "night-dive-week:2026-12-07",
@@ -5710,7 +5710,7 @@
    "date": "2026-12-08",
    "horizon": "2026-12-31",
    "p": 0.714,
-   "outcome": null
+   "outcome": true
   },
   {
    "id": "night-dive-week:2026-12-08",
@@ -5742,7 +5742,7 @@
    "date": "2026-12-09",
    "horizon": "2026-12-31",
    "p": 0.714,
-   "outcome": null
+   "outcome": true
   },
   {
    "id": "night-dive-week:2026-12-09",
@@ -5774,7 +5774,7 @@
    "date": "2026-12-10",
    "horizon": "2026-12-31",
    "p": 0.714,
-   "outcome": null
+   "outcome": true
   },
   {
    "id": "night-dive-week:2026-12-10",
@@ -5806,7 +5806,7 @@
    "date": "2026-12-11",
    "horizon": "2026-12-31",
    "p": 0.714,
-   "outcome": null
+   "outcome": true
   },
   {
    "id": "night-dive-week:2026-12-11",
@@ -5838,7 +5838,7 @@
    "date": "2026-12-12",
    "horizon": "2026-12-31",
    "p": 0.714,
-   "outcome": null
+   "outcome": true
   },
   {
    "id": "night-dive-week:2026-12-12",
@@ -5870,7 +5870,7 @@
    "date": "2026-12-13",
    "horizon": "2026-12-31",
    "p": 0.714,
-   "outcome": null
+   "outcome": true
   },
   {
    "id": "night-dive-week:2026-12-13",
@@ -5902,7 +5902,7 @@
    "date": "2026-12-15",
    "horizon": "2026-12-31",
    "p": 0.714,
-   "outcome": null
+   "outcome": true
   },
   {
    "id": "night-dive-week:2026-12-15",
@@ -5934,7 +5934,7 @@
    "date": "2026-12-16",
    "horizon": "2026-12-31",
    "p": 0.714,
-   "outcome": null
+   "outcome": true
   },
   {
    "id": "night-dive-week:2026-12-16",
@@ -5966,7 +5966,7 @@
    "date": "2026-12-17",
    "horizon": "2026-12-31",
    "p": 0.714,
-   "outcome": null
+   "outcome": true
   },
   {
    "id": "night-dive-week:2026-12-17",
@@ -5998,7 +5998,7 @@
    "date": "2026-12-18",
    "horizon": "2026-12-31",
    "p": 0.714,
-   "outcome": null
+   "outcome": true
   },
   {
    "id": "night-dive-week:2026-12-18",
@@ -6030,7 +6030,7 @@
    "date": "2026-12-19",
    "horizon": "2026-12-31",
    "p": 0.714,
-   "outcome": null
+   "outcome": true
   },
   {
    "id": "night-dive-week:2026-12-19",
@@ -6062,7 +6062,7 @@
    "date": "2026-12-20",
    "horizon": "2026-12-31",
    "p": 0.714,
-   "outcome": null
+   "outcome": true
   },
   {
    "id": "night-dive-week:2026-12-20",
@@ -6094,7 +6094,7 @@
    "date": "2026-12-21",
    "horizon": "2026-12-31",
    "p": 0.714,
-   "outcome": null
+   "outcome": true
   },
   {
    "id": "night-dive-week:2026-12-21",
@@ -6126,7 +6126,7 @@
    "date": "2026-12-22",
    "horizon": "2026-12-31",
    "p": 0.714,
-   "outcome": null
+   "outcome": true
   },
   {
    "id": "night-dive-week:2026-12-22",
@@ -6158,7 +6158,7 @@
    "date": "2026-12-23",
    "horizon": "2026-12-31",
    "p": 0.714,
-   "outcome": null
+   "outcome": true
   },
   {
    "id": "night-dive-week:2026-12-23",
@@ -6190,7 +6190,7 @@
    "date": "2026-12-24",
    "horizon": "2026-12-31",
    "p": 0.714,
-   "outcome": null
+   "outcome": true
   },
   {
    "id": "night-dive-week:2026-12-24",
@@ -6222,7 +6222,7 @@
    "date": "2026-12-25",
    "horizon": "2026-12-31",
    "p": 0.714,
-   "outcome": null
+   "outcome": true
   },
   {
    "id": "night-dive-week:2026-12-25",
@@ -6254,7 +6254,7 @@
    "date": "2026-12-26",
    "horizon": "2026-12-31",
    "p": 0.714,
-   "outcome": null
+   "outcome": true
   },
   {
    "id": "night-dive-week:2026-12-26",
@@ -6286,7 +6286,7 @@
    "date": "2026-12-27",
    "horizon": "2026-12-31",
    "p": 0.714,
-   "outcome": null
+   "outcome": true
   },
   {
    "id": "night-dive-week:2026-12-27",
@@ -6318,7 +6318,7 @@
    "date": "2026-12-28",
    "horizon": "2026-12-31",
    "p": 0.714,
-   "outcome": null
+   "outcome": true
   },
   {
    "id": "night-dive-week:2026-12-28",
@@ -6350,7 +6350,7 @@
    "date": "2026-12-29",
    "horizon": "2026-12-31",
    "p": 0.714,
-   "outcome": null
+   "outcome": true
   },
   {
    "id": "night-dive-week:2026-12-29",
@@ -6374,7 +6374,7 @@
    "date": "2026-12-30",
    "horizon": "2026-12-31",
    "p": 0.2,
-   "outcome": null
+   "outcome": false
   },
   {
    "id": "new-repo-month:2026-12-30",
@@ -6382,7 +6382,7 @@
    "date": "2026-12-30",
    "horizon": "2026-12-31",
    "p": 0.714,
-   "outcome": null
+   "outcome": true
   },
   {
    "id": "night-dive-week:2026-12-30",
@@ -6414,7 +6414,7 @@
    "date": "2026-12-31",
    "horizon": "2026-12-31",
    "p": 0.714,
-   "outcome": null
+   "outcome": true
   },
   {
    "id": "night-dive-week:2026-12-31",
@@ -6428,6 +6428,38 @@
    "id": "weekend-streak:2026-12-31",
    "market": "weekend-streak",
    "date": "2026-12-31",
+   "horizon": "2027-01-03",
+   "p": 0.107,
+   "outcome": null
+  },
+  {
+   "id": "python-commit:2027-01-01",
+   "market": "python-commit",
+   "date": "2027-01-01",
+   "horizon": "2027-01-02",
+   "p": 0.333,
+   "outcome": null
+  },
+  {
+   "id": "new-repo-month:2027-01-01",
+   "market": "new-repo-month",
+   "date": "2027-01-01",
+   "horizon": "2027-01-31",
+   "p": 0.714,
+   "outcome": null
+  },
+  {
+   "id": "night-dive-week:2027-01-01",
+   "market": "night-dive-week",
+   "date": "2027-01-01",
+   "horizon": "2027-01-03",
+   "p": 0.333,
+   "outcome": null
+  },
+  {
+   "id": "weekend-streak:2027-01-01",
+   "market": "weekend-streak",
+   "date": "2027-01-01",
    "horizon": "2027-01-03",
    "p": 0.107,
    "outcome": null
